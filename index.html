@@ -55,16 +55,41 @@ video { width: 100%; border-radius: 8px; background: #000; }
 <p>Plateforme de formation professionnelle</p>
 </div>
 <div class="container">
+
+  
 <aside class="sidebar">
+
 <h2>📚 Modules</h2>
+
 <ul class="video-list" id="videoList">
+
 {% for video in site.data.videos %}
 <li class="video-item {% if forloop.first %}active{% endif %}" onclick="loadVideo({{ forloop.index0 }})">
 <span class="num">{{ forloop.index }}</span>
 <span>{{ video.titulo }}</span>
 </li>
 {% endfor %}
+
 </ul>
+
+<hr style="margin:20px 0; border:none; border-top:2px solid #eee;">
+
+<h2>🇫🇷 Langues</h2>
+
+<a href="français/index.html"
+   style="
+      display:block;
+      text-align:center;
+      background:#28a745;
+      color:white;
+      padding:12px;
+      border-radius:8px;
+      text-decoration:none;
+      font-weight:bold;
+      margin-top:10px;
+   ">
+📖 Français Professionnel
+</a
 </aside>
 <main class="main">
 <video id="videoPlayer" controls>
