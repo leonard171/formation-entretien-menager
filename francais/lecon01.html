@@ -1,1 +1,186 @@
+<section class="lesson">
 
+<h1>Leçon 1 - Saluer le client-Greet the customer</h1>
+
+<h2>🎧 Audio</h2>
+<audio controls>
+  <source src="audio/lecon01.mp3" type="audio/mpeg">
+  Votre navigateur ne supporte pas l'audio HTML5.
+</audio>
+
+<h2>📖 Texte</h2>
+
+<h3>🇫🇷 Français</h3>
+
+<p>
+Bonjour Mme Martin. Je m'appelle John. Je travaille pour le service d'entretien ménager.
+Comment allez-vous aujourd'hui ? Je suis ici pour faire le ménage de votre domicile.
+Puis-je entrer ? Merci beaucoup. Je vais commencer par la cuisine et ensuite nettoyer la salle de bain.
+Si vous avez des questions, n'hésitez pas à me le dire. Je suis heureux de vous aider.
+Je vous souhaite une excellente journée.
+</p>
+
+<h3>🇬🇧 English</h3>
+
+<p>
+Hello Mrs. Martin. My name is John. I work for the housekeeping service.
+How are you today? I am here to clean your home.
+May I come in? Thank you very much. I will start with the kitchen and then clean the bathroom.
+If you have any questions, please do not hesitate to tell me.
+I am happy to help you.
+I wish you a wonderful day.
+</p>
+<table>
+<tr>
+<th>Français</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Bonjour</td>
+<td>Hello</td>
+</tr>
+<tr>
+<td>Comment allez-vous ?</td>
+<td>How are you?</td>
+</tr>
+<tr>
+<td>Merci</td>
+<td>Thank you</td>
+</tr>
+<tr>
+<td>Puis-je entrer ?</td>
+<td>May I come in?</td>
+</tr>
+<tr>
+<td>Ménage</td>
+<td>House cleaning</td>
+</tr>
+<tr>
+<td>Domicile</td>
+<td>Home</td>
+</tr>
+<tr>
+<td>Aider</td>
+<td>To help</td>
+</tr>
+<tr>
+<td>Excellente journée</td>
+<td>Have a nice day</td>
+</tr>
+</table>
+
+<h2>📚 Grammaire</h2>
+
+<p><strong>Le verbe être (présent)</strong></p>
+
+<ul>
+<li>Je suis</li>
+<li>Tu es</li>
+<li>Il est</li>
+<li>Elle est</li>
+<li>Nous sommes</li>
+<li>Vous êtes</li>
+<li>Ils sont</li>
+</ul>
+
+<p>
+Exemple :
+Je suis ici pour faire le ménage.
+</p>
+
+<h2>✍️ Orthographe</h2>
+
+<p>Attention à l'écriture :</p>
+
+<ul>
+<li>Bonjour</li>
+<li>Aujourd'hui</li>
+<li>Merci</li>
+<li>Ménage</li>
+<li>Domicile</li>
+<li>Excellente</li>
+</ul>
+
+<h2>🎙️ Compréhension orale</h2>
+
+<form id="quiz1">
+
+<p><strong>1. Comment s'appelle l'employé ?</strong></p>
+
+<label>
+<input type="radio" name="q1" value="A">
+ Pierre
+</label><br>
+
+<label>
+<input type="radio" name="q1" value="B">
+ John
+</label><br>
+
+<label>
+<input type="radio" name="q1" value="C">
+ Michel
+</label><br><br>
+
+<p><strong>2. Pourquoi est-il chez la cliente ?</strong></p>
+
+<label>
+<input type="radio" name="q2" value="A">
+ Pour réparer une fenêtre
+</label><br>
+
+<label>
+<input type="radio" name="q2" value="B">
+ Pour livrer un colis
+</label><br>
+
+<label>
+<input type="radio" name="q2" value="C">
+ Pour faire le ménage
+</label><br><br>
+
+<p><strong>3. Quelle est la première pièce mentionnée ?</strong></p>
+
+<label>
+<input type="radio" name="q3" value="A">
+ La cuisine
+</label><br>
+
+<label>
+<input type="radio" name="q3" value="B">
+ Le salon
+</label><br>
+
+<label>
+<input type="radio" name="q3" value="C">
+ La chambre
+</label><br><br>
+
+<button type="button" onclick="corrigerQuiz1()">
+Vérifier mes réponses
+</button>
+
+</form>
+
+<p id="resultat1"></p>
+
+</section>
+
+<script>
+function corrigerQuiz1() {
+
+let score = 0;
+
+if(document.querySelector('input[name="q1"]:checked')?.value === 'B')
+score++;
+
+if(document.querySelector('input[name="q2"]:checked')?.value === 'C')
+score++;
+
+if(document.querySelector('input[name="q3"]:checked')?.value === 'A')
+score++;
+
+document.getElementById('resultat1').innerHTML =
+'✅ Résultat : ' + score + ' / 3';
+}
+</script>
